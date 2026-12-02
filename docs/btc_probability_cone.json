@@ -1,85 +1,49 @@
 {
-  "updated_at": "2026-12-01T05:42:12.460278+00:00",
+  "updated_at": "2026-12-02T01:36:30.508598+00:00",
   "symbol": "BTC-USDT",
-  "last_price": 60525.9,
+  "last_price": 59831.0,
   "forecast_bars": 20,
-  "p_up_pct": 42.5,
-  "regime_state": 0,
-  "garch_sigma": 0.01845,
-  "drift": -0.00081,
+  "p_up_pct": 37.1,
+  "regime_state": 1,
+  "garch_sigma": 0.01627,
+  "drift": -0.00122,
   "percentiles": {
-    "p5": 52078.34,
-    "p25": 56534.1,
-    "p50": 59602.6,
-    "p75": 62867.54,
-    "p95": 68107.25
+    "p5": 51948.0,
+    "p25": 55742.71,
+    "p50": 58428.11,
+    "p75": 61276.49,
+    "p95": 65821.01
   },
   "volume": {
-    "current_volume": 377.29,
-    "avg_volume": 4900.81,
-    "z_score": -1.38,
+    "current_volume": 132.21,
+    "avg_volume": 4887.48,
+    "z_score": -1.45,
     "is_spike": false
   },
   "liquidation_zones": [
     {
       "leverage": 10,
-      "long_liq": 54473.31,
-      "short_liq": 66578.49
+      "long_liq": 53847.9,
+      "short_liq": 65814.1
     },
     {
       "leverage": 25,
-      "long_liq": 58104.86,
-      "short_liq": 62946.94
+      "long_liq": 57437.76,
+      "short_liq": 62224.24
     },
     {
       "leverage": 50,
-      "long_liq": 59315.38,
-      "short_liq": 61736.42
+      "long_liq": 58634.38,
+      "short_liq": 61027.62
     },
     {
       "leverage": 100,
-      "long_liq": 59920.64,
-      "short_liq": 61131.16
+      "long_liq": 59232.69,
+      "short_liq": 60429.31
     }
   ],
   "futures": null,
-  "large_trades": [
-    {
-      "price": 60536.1,
-      "size": 0.04456744,
-      "side": "sell",
-      "time": 1796103725992000000,
-      "time_iso": "2026-12-01T05:42:05.992000+00:00"
-    },
-    {
-      "price": 60534.1,
-      "size": 0.02110683,
-      "side": "sell",
-      "time": 1796103714324000000,
-      "time_iso": "2026-12-01T05:41:54.324000+00:00"
-    },
-    {
-      "price": 60534.1,
-      "size": 0.00936044,
-      "side": "sell",
-      "time": 1796103713837000000,
-      "time_iso": "2026-12-01T05:41:53.837000+00:00"
-    },
-    {
-      "price": 60534.1,
-      "size": 0.0008602,
-      "side": "sell",
-      "time": 1796103718955000000,
-      "time_iso": "2026-12-01T05:41:58.955000+00:00"
-    },
-    {
-      "price": 60521.2,
-      "size": 0.00073412,
-      "side": "buy",
-      "time": 1796103695549000000,
-      "time_iso": "2026-12-01T05:41:35.549000+00:00"
-    }
-  ],
+  "large_trades": [],
   "news_events": [
     {
       "date": "2026-11-05T00:00:00",
