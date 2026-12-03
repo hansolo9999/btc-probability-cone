@@ -1,49 +1,64 @@
 {
-  "updated_at": "2026-12-02T01:36:30.508598+00:00",
+  "updated_at": "2026-12-03T00:02:33.789520+00:00",
   "symbol": "BTC-USDT",
-  "last_price": 59831.0,
+  "last_price": 59014.4,
   "forecast_bars": 20,
-  "p_up_pct": 37.1,
-  "regime_state": 1,
-  "garch_sigma": 0.01627,
-  "drift": -0.00122,
+  "p_up_pct": 38.1,
+  "regime_state": 0,
+  "garch_sigma": 0.01716,
+  "drift": -0.00105,
   "percentiles": {
-    "p5": 51948.0,
-    "p25": 55742.71,
-    "p50": 58428.11,
-    "p75": 61276.49,
-    "p95": 65821.01
+    "p5": 50906.98,
+    "p25": 54896.38,
+    "p50": 57714.88,
+    "p75": 60648.83,
+    "p95": 65335.7
   },
   "volume": {
-    "current_volume": 132.21,
-    "avg_volume": 4887.48,
-    "z_score": -1.45,
+    "current_volume": 1.84,
+    "avg_volume": 4851.11,
+    "z_score": -1.46,
     "is_spike": false
   },
   "liquidation_zones": [
     {
       "leverage": 10,
-      "long_liq": 53847.9,
-      "short_liq": 65814.1
+      "long_liq": 53112.96,
+      "short_liq": 64915.84
     },
     {
       "leverage": 25,
-      "long_liq": 57437.76,
-      "short_liq": 62224.24
+      "long_liq": 56653.82,
+      "short_liq": 61374.98
     },
     {
       "leverage": 50,
-      "long_liq": 58634.38,
-      "short_liq": 61027.62
+      "long_liq": 57834.11,
+      "short_liq": 60194.69
     },
     {
       "leverage": 100,
-      "long_liq": 59232.69,
-      "short_liq": 60429.31
+      "long_liq": 58424.26,
+      "short_liq": 59604.54
     }
   ],
   "futures": null,
-  "large_trades": [],
+  "large_trades": [
+    {
+      "price": 59012.0,
+      "size": 0.21361,
+      "side": "buy",
+      "time": 1796256142427000000,
+      "time_iso": "2026-12-03T00:02:22.427000+00:00"
+    },
+    {
+      "price": 59006.8,
+      "size": 0.0285144,
+      "side": "buy",
+      "time": 1796256127426000000,
+      "time_iso": "2026-12-03T00:02:07.426000+00:00"
+    }
+  ],
   "news_events": [
     {
       "date": "2026-11-05T00:00:00",
@@ -54,7 +69,7 @@
     },
     {
       "date": "2026-11-04T00:00:00",
-      "move_pct": 3.95,
+      "move_pct": NaN,
       "price": 80511.3,
       "z_score": 2.82,
       "news": []
