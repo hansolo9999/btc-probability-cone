@@ -1,95 +1,80 @@
 {
-  "updated_at": "2026-12-03T00:02:33.789520+00:00",
+  "updated_at": "2026-12-04T01:50:18.759074+00:00",
   "symbol": "BTC-USDT",
-  "last_price": 59014.4,
+  "last_price": 52592.6,
   "forecast_bars": 20,
-  "p_up_pct": 38.1,
+  "p_up_pct": 50.8,
   "regime_state": 0,
-  "garch_sigma": 0.01716,
-  "drift": -0.00105,
+  "garch_sigma": 0.03761,
+  "drift": 1e-05,
   "percentiles": {
-    "p5": 50906.98,
-    "p25": 54896.38,
-    "p50": 57714.88,
-    "p75": 60648.83,
-    "p95": 65335.7
+    "p5": 40047.16,
+    "p25": 47221.47,
+    "p50": 52740.04,
+    "p75": 58699.94,
+    "p95": 69207.58
   },
   "volume": {
-    "current_volume": 1.84,
-    "avg_volume": 4851.11,
-    "z_score": -1.46,
+    "current_volume": 409.77,
+    "avg_volume": 5115.28,
+    "z_score": -1.28,
     "is_spike": false
   },
   "liquidation_zones": [
     {
       "leverage": 10,
-      "long_liq": 53112.96,
-      "short_liq": 64915.84
+      "long_liq": 47333.34,
+      "short_liq": 57851.86
     },
     {
       "leverage": 25,
-      "long_liq": 56653.82,
-      "short_liq": 61374.98
+      "long_liq": 50488.9,
+      "short_liq": 54696.3
     },
     {
       "leverage": 50,
-      "long_liq": 57834.11,
-      "short_liq": 60194.69
+      "long_liq": 51540.75,
+      "short_liq": 53644.45
     },
     {
       "leverage": 100,
-      "long_liq": 58424.26,
-      "short_liq": 59604.54
+      "long_liq": 52066.67,
+      "short_liq": 53118.53
     }
   ],
   "futures": null,
   "large_trades": [
     {
-      "price": 59012.0,
-      "size": 0.21361,
+      "price": 52596.7,
+      "size": 0.00124535,
       "side": "buy",
-      "time": 1796256142427000000,
-      "time_iso": "2026-12-03T00:02:22.427000+00:00"
-    },
-    {
-      "price": 59006.8,
-      "size": 0.0285144,
-      "side": "buy",
-      "time": 1796256127426000000,
-      "time_iso": "2026-12-03T00:02:07.426000+00:00"
+      "time": 1796349014159000000,
+      "time_iso": "2026-12-04T01:50:14.159000+00:00"
     }
   ],
   "news_events": [
     {
-      "date": "2026-11-05T00:00:00",
-      "move_pct": -5.49,
-      "price": 76087.9,
-      "z_score": -3.21,
+      "date": "2026-12-03T00:00:00",
+      "move_pct": -10.32,
+      "price": 52854.8,
+      "z_score": -4.29,
       "news": []
     },
     {
-      "date": "2026-11-04T00:00:00",
+      "date": "2026-11-05T00:00:00",
       "move_pct": NaN,
-      "price": 80511.3,
-      "z_score": 2.82,
+      "price": 76087.9,
+      "z_score": -3.21,
       "news": []
     }
   ],
   "paper_trading": {
-    "balance": 12088.03,
-    "total_return_pct": 20.88,
-    "total_trades": 6,
-    "wins": 3,
+    "balance": 13154.13,
+    "total_return_pct": 31.54,
+    "total_trades": 7,
+    "wins": 4,
     "losses": 3,
-    "win_rate": 50.0,
-    "position": {
-      "side": "short",
-      "entry_price": 64500.9,
-      "entry_date": "2026-11-14T21:09:53.387538+00:00",
-      "size": 0.089526,
-      "tp": 53699.13,
-      "sl": 67201.34,
-      "atr": 2700.44
-    }
+    "win_rate": 57.1,
+    "position": null
   }
 }
