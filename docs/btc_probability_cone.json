@@ -1,69 +1,55 @@
 {
-  "updated_at": "2026-12-05T03:26:16.896144+00:00",
+  "updated_at": "2026-12-05T13:02:25.205301+00:00",
   "symbol": "BTC-USDT",
-  "last_price": 44473.7,
+  "last_price": 41452.7,
   "forecast_bars": 20,
-  "p_up_pct": 36.5,
-  "regime_state": 1,
-  "garch_sigma": 0.03439,
-  "drift": -0.00247,
+  "p_up_pct": 3.5,
+  "regime_state": 2,
+  "garch_sigma": 0.05109,
+  "drift": -0.02049,
   "percentiles": {
-    "p5": 33001.15,
-    "p25": 38313.71,
-    "p50": 42347.7,
-    "p75": 46762.91,
-    "p95": 54444.36
+    "p5": 19086.97,
+    "p25": 23768.79,
+    "p50": 27503.45,
+    "p75": 31909.06,
+    "p95": 39848.29
   },
   "volume": {
-    "current_volume": 2207.12,
+    "current_volume": 6749.3,
     "avg_volume": 5280.69,
-    "z_score": -0.8,
+    "z_score": 0.38,
     "is_spike": false
   },
   "liquidation_zones": [
     {
       "leverage": 10,
-      "long_liq": 40026.33,
-      "short_liq": 48921.07
+      "long_liq": 37307.43,
+      "short_liq": 45597.97
     },
     {
       "leverage": 25,
-      "long_liq": 42694.75,
-      "short_liq": 46252.65
+      "long_liq": 39794.59,
+      "short_liq": 43110.81
     },
     {
       "leverage": 50,
-      "long_liq": 43584.23,
-      "short_liq": 45363.17
+      "long_liq": 40623.65,
+      "short_liq": 42281.75
     },
     {
       "leverage": 100,
-      "long_liq": 44028.96,
-      "short_liq": 44918.44
+      "long_liq": 41038.17,
+      "short_liq": 41867.23
     }
   ],
   "futures": null,
   "large_trades": [
     {
-      "price": 44479.4,
-      "size": 0.05392818,
+      "price": 41421.7,
+      "size": 0.071328,
       "side": "buy",
-      "time": 1796441169304000000,
-      "time_iso": "2026-12-05T03:26:09.304000+00:00"
-    },
-    {
-      "price": 44441.3,
-      "size": 0.04174889,
-      "side": "buy",
-      "time": 1796441160899000000,
-      "time_iso": "2026-12-05T03:26:00.899000+00:00"
-    },
-    {
-      "price": 44441.3,
-      "size": 0.04171971,
-      "side": "buy",
-      "time": 1796441160899000000,
-      "time_iso": "2026-12-05T03:26:00.899000+00:00"
+      "time": 1796475738111000000,
+      "time_iso": "2026-12-05T13:02:18.111000+00:00"
     }
   ],
   "news_events": [
