@@ -1,45 +1,45 @@
 {
-  "updated_at": "2026-12-20T23:11:55.665104+00:00",
+  "updated_at": "2026-12-21T04:39:21.704958+00:00",
   "symbol": "BTC-USDT",
-  "last_price": 46281.2,
+  "last_price": 45537.6,
   "forecast_bars": 20,
-  "p_up_pct": 38.9,
-  "regime_state": 1,
-  "garch_sigma": 0.02319,
-  "drift": -0.00138,
+  "p_up_pct": 44.4,
+  "regime_state": 0,
+  "garch_sigma": 0.02418,
+  "drift": -0.00077,
   "percentiles": {
-    "p5": 37951.89,
-    "p25": 41998.83,
-    "p50": 45031.84,
-    "p75": 48259.93,
-    "p95": 53460.54
+    "p5": 37658.66,
+    "p25": 41853.14,
+    "p50": 44866.46,
+    "p75": 48173.64,
+    "p95": 53539.99
   },
   "volume": {
-    "current_volume": 2963.43,
-    "avg_volume": 3874.23,
-    "z_score": -0.27,
+    "current_volume": 2037.39,
+    "avg_volume": 3941.79,
+    "z_score": -0.58,
     "is_spike": false
   },
   "liquidation_zones": [
     {
       "leverage": 10,
-      "long_liq": 41653.08,
-      "short_liq": 50909.32
+      "long_liq": 40983.84,
+      "short_liq": 50091.36
     },
     {
       "leverage": 25,
-      "long_liq": 44429.95,
-      "short_liq": 48132.45
+      "long_liq": 43716.1,
+      "short_liq": 47359.1
     },
     {
       "leverage": 50,
-      "long_liq": 45355.58,
-      "short_liq": 47206.82
+      "long_liq": 44626.85,
+      "short_liq": 46448.35
     },
     {
       "leverage": 100,
-      "long_liq": 45818.39,
-      "short_liq": 46744.01
+      "long_liq": 45082.22,
+      "short_liq": 45992.98
     }
   ],
   "futures": null,
